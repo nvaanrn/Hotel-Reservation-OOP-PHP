@@ -1,0 +1,36 @@
+[
+    {
+        "username": "admin",
+        "password": "$2y$10$y3v7lqK.Yq8OV4wMyqkkuOr9Q8WPGjalYXJvv9sOlUg0cMAs27wGm"
+    },
+    {
+        "username": "inul",
+        "password": "$2y$10$2uwmddTTA\/eYRM8N\/x.2leyJ74.RiQ.Ccn\/Emg.Vzqj.kcfF02BUO"
+    },
+    {
+        "username": "eka",
+        "password": "$2y$10$WNqY1Po0i\/HQwy6cFlBCWuOdvN5e3Yq9kx\/UJWOIC\/pdQCB6\/GS7u"
+    },
+    {
+        "username": "sania",
+        "password": "$2y$10$T1ZGH.fnBBJFZWVJeRBaAeJy7hopzfxCFVpF2Yx.ErksZ78JGUmPK"
+    },
+    {
+        "name": "iah sopiah",
+        "username": "iah",
+        "email": "iahsopiah@gmail.com",
+        "password": "$2y$10$3FbgMKxLLwiA1erP8lNNgunFWXp2GGnweX8.NJjDDFI1qJGfL4fUa"
+    },
+    {
+        "name": "boim",
+        "username": "boim",
+        "email": "s@s",
+        "password": "$2y$10$OtGWQMlp3RBbzWrUPwCDyeeIBxt7kUDf\/MxoP0qjLqh19hTf8n4\/."
+    },
+    {
+        "name": "Nova",
+        "username": "nova123",
+        "email": "nvan@gmail.com",
+        "password": "$2y$10$.38RO85RI6AaLBdagmV5H.QyigVS9SQDz.UUUzqvno1WvvwNYfFSm"
+    }
+]

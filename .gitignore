@@ -1,0 +1,13 @@
+# Upload bukti pembayaran
+bukti/*
+
+# Kecuali foldernya tetap ada
+!bukti/.gitkeep
+
+# File sistem
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/

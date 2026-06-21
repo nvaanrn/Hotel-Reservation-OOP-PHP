@@ -1,0 +1,198 @@
+[
+  {
+    "id": 1,
+    "name": "Novaria Skyline Jakarta",
+    "city": "Jakarta",
+    "location": "Jl. Jend. Sudirman No.88, Jakarta Pusat",
+    "description": "Menara hotel modern 28 lantai dengan fasad kaca premium di koridor bisnis utama Jakarta. Setiap kamar menawarkan panorama skyline kota yang memukau, dengan akses langsung ke kawasan perbelanjaan dan perkantoran kelas dunia.",
+    "tagline": "Menara Mewah di Jantung Ibu Kota",
+    "image": "img/hotels/jakarta.png",
+    "star": 5,
+    "rating": 4.9,
+    "reviews": 3847,
+    "price_start": 850000,
+    "amenities": ["Kolam Renang Rooftop", "Spa & Wellness", "Restoran Fine Dining", "Business Center", "Valet Parking", "Gym 24 Jam"],
+    "rooms": [
+      {
+        "number": 101,
+        "type": "Standar",
+        "size": "28 m²",
+        "bed": "King Bed",
+        "capacity": 2,
+        "price": 850000,
+        "description": "Kamar standar nyaman dengan jendela panoramik menghadap gedung-gedung ikonik Jakarta. Dilengkapi kasur king size premium, meja kerja, dan kamar mandi marble.",
+        "image": "img/standart.jpg",
+        "amenities": ["King Bed", "AC", "Minibar", "Safe Deposit", "Smart TV 55\""]
+      },
+      {
+        "number": 102,
+        "type": "Deluxe",
+        "size": "40 m²",
+        "bed": "King Bed + Sofa",
+        "capacity": 3,
+        "price": 1250000,
+        "description": "Kamar deluxe luas dengan sudut kota yang lebih lebar dan ruang santai terpisah. Ideal untuk eksekutif yang menginginkan kenyamanan premium.",
+        "image": "img/deluxe.jpg",
+        "amenities": ["King Bed", "Sofa Bed", "AC", "Minibar", "Smart TV 65\"", "Bathtub"]
+      },
+      {
+        "number": 103,
+        "type": "Suite",
+        "size": "72 m²",
+        "bed": "King Bed + Living Room",
+        "capacity": 4,
+        "price": 2800000,
+        "description": "Suite eksklusif di lantai 22 dengan pemandangan 180° kota Jakarta. Ruang tamu terpisah, dapur kecil, dan jacuzzi private menghadap city skyline.",
+        "image": "img/suite.jpg",
+        "amenities": ["King Bed", "Living Room", "Jacuzzi", "Pantry", "Smart TV 75\"", "Butler Service"]
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Novaria Sawah Bali Resort",
+    "city": "Bali",
+    "location": "Jl. Subak Sok Wayah, Ubud, Gianyar",
+    "description": "Villa mewah bergaya arsitektur tradisional Bali tersembunyi di antara hamparan sawah bertingkat Ubud yang memesona. Kolam renang infinity menghadap panorama alam hijau, dikelilingi pepohonan tropis dan aliran sungai alami.",
+    "tagline": "Surga Tersembunyi di Ubud",
+    "image": "img/hotels/bali.png",
+    "star": 5,
+    "rating": 4.8,
+    "reviews": 2619,
+    "price_start": 1200000,
+    "amenities": ["Infinity Pool", "Spa Tradisional", "Yoga Pavilion", "Restoran Sawah View", "Sunset Lounge", "Rice Field Trekking"],
+    "rooms": [
+      {
+        "number": 201,
+        "type": "Standar",
+        "size": "35 m²",
+        "bed": "Queen Bed",
+        "capacity": 2,
+        "price": 1200000,
+        "description": "Kamar bergaya villa Bali dengan teras pribadi menghadap taman tropis. Dekorasi kayu jati dan kain batik otentik menciptakan suasana pulau yang autentik.",
+        "image": "img/standart.jpg",
+        "amenities": ["Queen Bed", "AC & Kipas", "Teras Pribadi", "Outdoor Bath", "Smart TV"]
+      },
+      {
+        "number": 202,
+        "type": "Deluxe",
+        "size": "55 m²",
+        "bed": "King Bed",
+        "capacity": 2,
+        "price": 1850000,
+        "description": "Villa deluxe eksklusif dengan pemandangan sawah bertingkat langsung dari kamar tidur. Kolam renang semi-private, taman bunga frangipani, dan balkon luas.",
+        "image": "img/deluxe.jpg",
+        "amenities": ["King Bed", "Private Garden", "Semi-Private Pool", "AC", "Outdoor Bath", "Rice Field View"]
+      },
+      {
+        "number": 203,
+        "type": "Suite",
+        "size": "110 m²",
+        "bed": "King Bed + Living Villa",
+        "capacity": 4,
+        "price": 3500000,
+        "description": "Villa suite mewah satu lantai dengan kolam renang private menghadap hamparan sawah. Bale bengong (paviliun santai) tradisional, butler service 24 jam, dan akses ke sunrise trekking eksklusif.",
+        "image": "img/suite.jpg",
+        "amenities": ["King Bed", "Private Pool", "Bale Bengong", "Butler 24h", "Kitchen", "Infinity Sawah View"]
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Novaria Heritage Bandung",
+    "city": "Bandung",
+    "location": "Jl. Ir. H. Juanda No.112, Dago, Bandung",
+    "description": "Bangunan kolonial Belanda bersejarah awal abad ke-20 yang direstorasi menjadi hotel butik eksklusif. Dikelilingi taman bunga Belanda yang rimbun dan suasana pegunungan Dago yang sejuk di 768 mdpl.",
+    "tagline": "Warisan Kolonial di Pegunungan Dago",
+    "image": "img/hotels/bandung.png",
+    "star": 4,
+    "rating": 4.7,
+    "reviews": 1924,
+    "price_start": 650000,
+    "amenities": ["Taman Bunga Luas", "Kolam Renang Outdoor", "Restoran Heritage", "Perpustakaan Kolonial", "Afternoon Tea", "Mountain View"],
+    "rooms": [
+      {
+        "number": 301,
+        "type": "Standar",
+        "size": "30 m²",
+        "bed": "Queen Bed",
+        "capacity": 2,
+        "price": 650000,
+        "description": "Kamar bergaya kolonial klasik dengan furnitur antik kayu jati dan batas jendela besar menghadap taman bunga. Suasana hangat dan nostalgia era kolonial yang elegan.",
+        "image": "img/standart.jpg",
+        "amenities": ["Queen Bed", "AC", "Furnitur Antik", "Taman View", "Smart TV", "Tea Maker"]
+      },
+      {
+        "number": 302,
+        "type": "Deluxe",
+        "size": "45 m²",
+        "bed": "King Bed",
+        "capacity": 3,
+        "price": 950000,
+        "description": "Kamar deluxe di sayap utama bangunan heritage dengan langit-langit tinggi khas arsitektur Belanda. Teras pribadi menghadap taman bunga dan area kolam renang outdoor.",
+        "image": "img/deluxe.jpg",
+        "amenities": ["King Bed", "Teras", "AC", "Bathtub Antik", "Smart TV", "Garden View"]
+      },
+      {
+        "number": 303,
+        "type": "Suite",
+        "size": "80 m²",
+        "bed": "King Bed + Ruang Tamu",
+        "capacity": 4,
+        "price": 1800000,
+        "description": "Suite premium di lantai dua bangunan utama dengan pemandangan taman dan pegunungan Bandung. Ruang tamu klasik dengan perapian ornamental, perpustakaan mini, dan akses balkon panoramik.",
+        "image": "img/suite.jpg",
+        "amenities": ["King Bed", "Living Room", "Balkon Panoramik", "Fireplace", "Mini Library", "Mountain View"]
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Novaria Grand Surabaya",
+    "city": "Surabaya",
+    "location": "Jl. Basuki Rahmat No.67, Embong Kaliasin, Surabaya",
+    "description": "Hotel bisnis premium bintang 5 dengan arsitektur kontemporer megah dan grand entrance air mancur yang ikonik. Lobi atrium 8 lantai, fasilitas MICE bertaraf internasional, dan restoran ballroom terbesar di Surabaya.",
+    "tagline": "Pusat Bisnis Premium di Kota Pahlawan",
+    "image": "img/hotels/surabaya.png",
+    "star": 5,
+    "rating": 4.8,
+    "reviews": 2103,
+    "price_start": 900000,
+    "amenities": ["Grand Ballroom", "Business Center", "Kolam Renang Indoor", "Executive Lounge", "Airport Transfer", "Gym & Spa"],
+    "rooms": [
+      {
+        "number": 401,
+        "type": "Standar",
+        "size": "32 m²",
+        "bed": "King Bed",
+        "capacity": 2,
+        "price": 900000,
+        "description": "Kamar bisnis modern dengan desain kontemporer bersih dan nyaman. Meja kerja ergonomis, koneksi WiFi ultra-cepat, dan pemandangan kota Surabaya dari lantai atas.",
+        "image": "img/standart.jpg",
+        "amenities": ["King Bed", "Work Desk", "AC", "Minibar", "Smart TV 55\"", "City View"]
+      },
+      {
+        "number": 402,
+        "type": "Deluxe",
+        "size": "48 m²",
+        "bed": "King Bed + Lounge Chair",
+        "capacity": 3,
+        "price": 1400000,
+        "description": "Kamar deluxe dengan area kerja premium dan akses ke Executive Lounge. Dilengkapi sistem audio premium, safe deposit eksklusif, dan pemandangan atrium hotel yang memukau.",
+        "image": "img/deluxe.jpg",
+        "amenities": ["King Bed", "Executive Lounge", "AC", "Bathtub", "Smart TV 65\"", "Premium Audio"]
+      },
+      {
+        "number": 403,
+        "type": "Suite",
+        "size": "90 m²",
+        "bed": "King Bed + Full Living Room",
+        "capacity": 5,
+        "price": 3200000,
+        "description": "Presidential suite di lantai eksekutif dengan panorama full-city Surabaya. Ruang tamu formal, meja makan 6 orang, dapur lengkap, dan meeting room private. Termasuk butler 24 jam dan akses complimentary ke semua fasilitas.",
+        "image": "img/suite.jpg",
+        "amenities": ["King Bed", "Living Room", "Dining Area", "Kitchen", "Butler 24h", "Meeting Room"]
+      }
+    ]
+  }
+]
